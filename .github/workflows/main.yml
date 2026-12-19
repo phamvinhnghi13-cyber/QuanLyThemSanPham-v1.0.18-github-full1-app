@@ -146,7 +146,7 @@ jobs:
             "            storeFile file(\x27release-keystore.jks\x27)",
             "            storePassword System.getenv(\x27ANDROID_KEYSTORE_PASSWORD\x27) ?: \x27lkptm123456\x27",
             "            keyAlias System.getenv(\x27ANDROID_KEY_ALIAS\x27) ?: \x27lkptm-release\x27",
-            "            keyPassword System.getenv(\x27ANDROID_KEY_PASSWORD\x27) ?: \x27lkptm-release\x27",
+            "            keyPassword System.getenv(\x27ANDROID_KEY_PASSWORD\x27) ?: \x27lkptm123456\x27",
             "        }",
             "    }",
             ""
